@@ -237,14 +237,14 @@ const path = location.pathname.replace(/^\/+|\/+$/g,'');
 const whatsapp = message => 'https://wa.me/5554981514108?text=' + encodeURIComponent(message);
 const onlineCalendar = 'https://calendar.app.google/4RRc1sFWevkYAi8M7';
 const scheduling = {
-  'psicoterapia-adultos':{service:'psicoterapia para adultos',presencial:'Agendar psicoterapia presencial',online:'Agendar psicoterapia online'},
-  'psicoterapia-criancas-adolescentes':{service:'psicoterapia para criança ou adolescente',presencial:'Agendar psicoterapia presencial',online:'Agendar psicoterapia online'},
-  'avaliacao-adultos':{service:'avaliação neuropsicológica de adulto',presencial:'Agendar avaliação presencial',online:'Agendar avaliação online'},
-  'avaliacao-criancas-adolescentes':{service:'avaliação neuropsicológica de criança ou adolescente',presencial:'Agendar avaliação presencial'},
-  'avaliacao-bebes-criancas-pequenas':{service:'avaliação de bebê ou criança pequena',presencial:'Agendar avaliação presencial'},
-  'acompanhamento-tdah':{service:'psicoterapia para pessoa com TDAH',presencial:'Agendar psicoterapia presencial',online:'Agendar psicoterapia online'},
-  'acompanhamento-autismo':{service:'psicoterapia para pessoa autista',presencial:'Agendar psicoterapia presencial',online:'Agendar psicoterapia online'},
-  'organizacao-planejamento-autonomia':{service:'Organização e Planejamento para Adultos com TDAH',presencial:'Agendar atendimento presencial',online:'Agendar atendimento online'},
+  'psicoterapia-adultos':{service:'psicoterapia para adultos',presencial:'Agendar psicoterapia presencial em Taquara',online:'Agendar psicoterapia online'},
+  'psicoterapia-criancas-adolescentes':{service:'psicoterapia para criança ou adolescente',presencial:'Agendar psicoterapia presencial em Taquara',online:'Agendar psicoterapia online'},
+  'avaliacao-adultos':{service:'avaliação neuropsicológica de adulto',presencial:'Agendar avaliação neuropsicológica presencial em Taquara',online:'Agendar avaliação online'},
+  'avaliacao-criancas-adolescentes':{service:'avaliação neuropsicológica de criança ou adolescente',presencial:'Agendar avaliação neuropsicológica presencial em Taquara'},
+  'avaliacao-bebes-criancas-pequenas':{service:'avaliação de bebê ou criança pequena',presencial:'Agendar avaliação presencial em Taquara'},
+  'acompanhamento-tdah':{service:'psicoterapia para pessoa com TDAH',presencial:'Agendar psicoterapia presencial em Taquara',online:'Agendar psicoterapia online'},
+  'acompanhamento-autismo':{service:'psicoterapia para pessoa autista',presencial:'Agendar psicoterapia presencial em Taquara',online:'Agendar psicoterapia online'},
+  'organizacao-planejamento-autonomia':{service:'Organização e Planejamento para Adultos com TDAH',presencial:'Agendar atendimento presencial em Taquara',online:'Agendar atendimento online'},
   'orientacao-profissional-carreira':{service:'orientação profissional e de carreira',presencial:'Conversar pelo WhatsApp',whatsappMessage:'Olá, Luani. Encontrei seu site e gostaria de conversar sobre a orientação profissional e de carreira e verificar os próximos passos para iniciar.'}
 };
 
