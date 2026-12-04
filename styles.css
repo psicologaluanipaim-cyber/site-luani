@@ -188,3 +188,13 @@ h3{font-size:1.35rem}
 
 /* Conteúdos: alinhamento uniforme à esquerda em listas e artigos. */
 .blog-hero,.blog-list,.blog-category,.blog-card,.blog-article,.blog-article>.eyebrow,.blog-byline,.blog-prose{text-align:left}
+
+
+/* Botões contextuais ao final dos artigos */
+.article-cta{max-width:760px;margin:3rem auto 0;padding:1.7rem 0 0;border-top:1px solid var(--line)}
+.article-cta h2{font-size:clamp(1.65rem,3vw,2rem);margin:0 0 .7rem}
+.article-cta>p{color:var(--muted);margin:0 0 1.2rem;font-size:.98rem;line-height:1.65}
+.article-cta-links{display:grid;gap:.75rem}
+.article-cta-links a{display:flex;align-items:center;justify-content:center;min-height:3.2rem;padding:.8rem 1.25rem;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;text-align:center;font-weight:600;line-height:1.35;transition:.2s ease}
+.article-cta-links a:hover,.article-cta-links a:focus-visible{transform:translateY(-1px);box-shadow:0 8px 22px rgba(39,70,76,.16);background:#315f68}
+@media(max-width:560px){.article-cta{margin-top:2.4rem}.article-cta-links a{padding:.85rem 1rem}}
