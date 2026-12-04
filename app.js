@@ -308,7 +308,14 @@ const articleCtas = {
   'como-aprender-dizer-nao-estabelecer-limites':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
   'avaliacao-neuropsicologica-bebes-criancas-pequenas':[{label:'Saiba mais sobre a avaliação de bebês e crianças pequenas',url:'/avaliacao-bebes-criancas-pequenas/'}],
   'por-que-nunca-acho-que-esta-bom-o-suficiente':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
-  'por-que-nao-consigo-controlar-minhas-emocoes':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}]
+  'por-que-nao-consigo-controlar-minhas-emocoes':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'baixa-autoestima-na-vida-profissional':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'como-escolhemos-parceiros-amorosos-parte-1':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'como-escolhemos-nossos-parceiros-parte-2':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'cuidando-dos-traumas':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'o-que-e-avaliacao-neuropsicologica':[{label:'Saiba mais sobre a avaliação neuropsicológica de adultos',url:'/avaliacao-adultos/'},{label:'Saiba mais sobre a avaliação neuropsicológica de crianças e adolescentes',url:'/avaliacao-criancas-adolescentes/'}],
+  'o-que-e-psicoterapia':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}],
+  'o-que-e-terapia-do-esquema':[{label:'Saiba mais sobre a psicoterapia para adultos',url:'/psicoterapia-adultos/'}]
 };
 function renderArticleCtas(article){
   const links=articleCtas[article.slug];
