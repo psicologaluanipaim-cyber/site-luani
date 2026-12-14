@@ -67,14 +67,14 @@ function renderBlocks(blocks = []) {
       return "<" + block.type + ">" + (block.items || []).map(item => "<li>" + esc(item) + "</li>").join("") + "</" + block.type + ">";
     }
     let text = String(block.text ?? "");
-    if (index === 0) text = text.replace(/^\\d+\\.\\s*/, "");
+    if (index === 0) text = text.replace(/^\d+\.\s*/, "");
     return "<p>" + esc(text) + "</p>";
-  }).join("\\n");
+  }).join("\n");
 }
 
 function shell(title, description, canonical, body, jsonLd = null) {
   const schema = jsonLd ? '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, "\\u003c") + "</script>" : "";
-  return '<!doctype html>\\n<html lang="pt-BR">\\n<head>\\n<meta charset="utf-8">\\n<meta name="viewport" content="width=device-width,initial-scale=1">\\n<meta name="description" content="' + esc(description) + '">\\n<title>' + esc(title) + '</title>\\n<link rel="canonical" href="' + canonical + '">\\n<link rel="icon" type="image/svg+xml" href="/favicon.svg">\\n<link rel="stylesheet" href="/styles.css?v=57">\\n' + schema + '\\n<script defer src="/app.js?v=62"></script>\\n</head>\\n<body>' + body + '</body>\\n</html>\\n';
+  return '<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="description" content="' + esc(description) + '">\n<title>' + esc(title) + '</title>\n<link rel="canonical" href="' + canonical + '">\n<link rel="icon" type="image/svg+xml" href="/favicon.svg">\n<link rel="stylesheet" href="/styles.css?v=57">\n' + schema + '\n<script defer src="/app.js?v=62"></script>\n</head>\n<body>' + body + '</body>\n</html>\n';
 }
 
 const header = '<header class="site-header"><nav class="nav" aria-label="Navegação principal"><a class="brand" href="/"><span class="monogram">LP</span><span class="brand-copy"><span class="brand-name">Luani dos Santos Paim</span><span class="brand-sub">Psicóloga e Neuropsicóloga · CRP 07/30072</span></span></a><a href="/#servicos">Serviços</a><a href="/sobre/">Sobre mim</a><a href="/conteudos/">Conteúdos</a><a class="nav-cta" href="/#escolher-atendimento">Escolher atendimento</a></nav></header>';
