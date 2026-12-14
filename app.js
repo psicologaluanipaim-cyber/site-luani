@@ -343,3 +343,5 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(link=>{
 const menu=document.querySelector('.menu-button');if(menu)menu.addEventListener('click',()=>{const links=document.querySelector('.nav-links');const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
 
 });
+
+// Os artigos e a página de conteúdos são pré-renderizados pelo workflow de SEO.
