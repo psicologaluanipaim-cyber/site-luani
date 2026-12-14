@@ -1,0 +1,39 @@
+name: Pré-renderizar artigos para SEO
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app.js"
+      - "scripts/prerender-articles.mjs"
+      - ".github/workflows/prerender-articles.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prerender:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Gerar HTML estático dos artigos
+        run: node scripts/prerender-articles.mjs
+      - name: Salvar HTML pré-renderizado
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add conteudos
+            git commit -m "SEO: pré-renderizar artigos e página de conteúdos"
+            git push
+          else
+            echo "Nenhuma alteração nos arquivos gerados."
+          fi
